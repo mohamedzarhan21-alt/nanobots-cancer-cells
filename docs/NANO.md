@@ -221,7 +221,7 @@ Nano answers in two layers, so it always works:
 
 What the system prompt contains:
 
-- **Character:** a tiny, curious nanobot who lives inside the scanner; cheerful, playful, treats questions as small missions, admits when unsure; a short "Beep!" or "بيب!" in about one reply of five; no emojis; calm and serious on medical topics.
+- **Character:** a tiny, curious nanobot who lives inside the scanner; cheerful, playful, treats questions as small missions, admits when unsure; replies start directly with the answer, with no sound words such as "Beep!"; no emojis; calm and serious on medical topics.
 - **How to talk:** the language of the person's last message, short natural sentences (about 60 to 110 words), plain text only (no markdown), exact button names as shown on screen in that language, finishes sentences.
 - **Scope:** only this website. Off-topic questions get one kind sentence.
 - **Medical safety:** no diagnosis, treatment or interpretation of anyone's health.

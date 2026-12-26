@@ -416,7 +416,7 @@
     "placeholder": "Ask anything about the site",
     "send": "Send",
     "typing": "{{name}} is typing",
-    "welcome": "Beep! I'm {{name}}, a tiny nanobot who lives inside this scanner. I know every page and button on this site, so give me a mission, in English or Arabic.",
+    "welcome": "I'm {{name}}, a tiny nanobot who lives inside this scanner. I know every page and button on this site, so give me a mission, in English or Arabic.",
     "status": {
       "idle": "Online and curious",
       "thinking": "Scanning for the answer...",
