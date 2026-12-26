@@ -1,0 +1,11 @@
+.vercel
+.env*
+# generated or heavy files that stay out of the repository
+docs/screenshots/
+docs/guide-shots/
+docs/nano-images/
+docs/cursor-preview/
+docs/Nano_Guide.pdf
+docs/Nanobots_Website_Guide.pdf
+frontend/tsconfig.tsbuildinfo
+.ruff_cache/

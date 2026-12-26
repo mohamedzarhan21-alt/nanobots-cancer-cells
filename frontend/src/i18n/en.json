@@ -1,0 +1,538 @@
+{
+  "brand": "Nanobots and Cancer Cells",
+  "common": {
+    "loading": "Loading",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "done": "Done"
+  },
+  "nav": {
+    "skip": "Skip to main content",
+    "main": "Main navigation",
+    "menu": "Menu",
+    "home": "Home",
+    "simulation": "Simulation",
+    "results": "My Results",
+    "doctor": "Doctor",
+    "review": "Review queue",
+    "admin": "Admin",
+    "content": "Content",
+    "accounts": "Accounts",
+    "logs": "Logs",
+    "settings": "Settings",
+    "profile": "Profile",
+    "login": "Log in",
+    "register": "Sign up",
+    "logout": "Log out",
+    "switchLanguage": "Switch language",
+    "lightMode": "Switch to light mode",
+    "darkMode": "Switch to dark mode",
+    "userResults": "Users' results",
+    "install": "Install app",
+    "installHint": "Install this site as an app on your device"
+  },
+  "footer": {
+    "note": "Educational project. No real patient data is collected."
+  },
+  "model": {
+    "notConnected": "Model not connected yet",
+    "connected": "Model connected"
+  },
+  "roles": {
+    "user": "User",
+    "doctor": "Doctor",
+    "admin": "Admin"
+  },
+  "home": {
+    "pageTitle": "Nanobots and Cancer Cells",
+    "eyebrow": "Lung CT scan",
+    "title": "See where the cancer is in a lung scan",
+    "lead": "Open a lung CT scan, press Analyze, and read the cancer type, grade and stage, with the tumor marked in color.",
+    "cta": "Try the simulation",
+    "stepsTitle": "Three steps. No experience needed.",
+    "steps": {
+      "choose": {
+        "title": "Open the scan",
+        "text": "The lung CT scan is ready on the Simulation page."
+      },
+      "start": {
+        "title": "Press Analyze",
+        "text": "Watch the scan being read and the suspected area being marked."
+      },
+      "read": {
+        "title": "Read the result",
+        "text": "Cancer type, grade and stage with clear colors, and a guide to every color."
+      }
+    }
+  },
+  "auth": {
+    "eyebrow": "Your account",
+    "loginTitle": "Log in",
+    "loginHeading": "Welcome back",
+    "loginLead": "Log in to run the simulation and keep your results.",
+    "registerTitle": "Sign up",
+    "registerHeading": "Create your account",
+    "registerLead": "It takes a minute. We only ask for your name, email and a password.",
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "passwordHint": "At least {{count}} characters. A short sentence works well.",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "login": "Log in",
+    "register": "Sign up",
+    "noAccount": "No account yet?",
+    "haveAccount": "Already have an account?",
+    "errors": {
+      "email": "Enter a valid email address.",
+      "name": "Enter your name.",
+      "password": "Use at least {{count}} characters.",
+      "invalid": "Some details are not valid. Check them and try again."
+    }
+  },
+  "sim": {
+    "resultTitle": "Your result"
+  },
+  "legend": {
+    "title": "What do the colors mean?"
+  },
+  "result": {
+    "runAgain": "Run again",
+    "share": "Share with a Doctor",
+    "download": "Download image",
+    "openSaved": "Open saved result"
+  },
+  "share": {
+    "title": "Share with a Doctor",
+    "lead": "Tick a Doctor to let them see this result. Untick to stop sharing at any time.",
+    "none": "There are no verified Doctors yet."
+  },
+  "results": {
+    "eyebrow": "Your saved runs",
+    "title": "My Results",
+    "empty": "You have not saved any result yet.",
+    "emptyCta": "Run the simulation",
+    "rename": "Rename",
+    "name": "Name",
+    "deleteTitle": "Delete this result?",
+    "deleteText": "\"{{name}}\" will be deleted for good.",
+    "back": "Back to results",
+    "sharedBy": "{{title}} · account {{name}} ({{email}})",
+    "readOnly": "Read-only view of a user's result",
+    "imagingLine": "Scan: {{type}}"
+  },
+  "comments": {
+    "title": "Doctor comments",
+    "none": "No comments yet.",
+    "write": "Write a comment",
+    "visibleToOwner": "The owner of this result can read your comment.",
+    "send": "Send comment"
+  },
+  "profile": {
+    "title": "Profile",
+    "since": "member since {{date}}",
+    "details": "Your details",
+    "language": "Language",
+    "saved": "Profile saved",
+    "password": "Change password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "changePassword": "Change password",
+    "passwordChanged": "Password changed",
+    "doctorTitle": "Doctor role",
+    "doctorLead": "Doctors can review medical pages and comment on results shared with them. An Admin checks credentials outside this site before granting the role.",
+    "doctorPending": "Request pending. You have no Doctor access yet.",
+    "doctorDeclined": "Your last request was declined.",
+    "doctorNote": "Note for the Admin (optional)",
+    "doctorNoteHint": "Do not write medical record numbers or patient data.",
+    "doctorRequest": "Request Doctor role",
+    "requestSent": "Request sent",
+    "lastRequest": "Last request: {{date}}",
+    "dangerTitle": "Delete account",
+    "dangerText": "This removes your account, your saved results and your shares for good.",
+    "deleteAccount": "Delete my account",
+    "deleteConfirm": "Enter your password to confirm. This cannot be undone."
+  },
+  "content": {
+    "title": "Content",
+    "adminEyebrow": "Admin",
+    "adminLead": "Write pages in both languages. Medical pages need a Doctor's approval before they can be published.",
+    "doctorEyebrow": "Doctor",
+    "doctorTitle": "Review queue",
+    "doctorLead": "Medical pages waiting for your review, and drafts you can write.",
+    "new": "New page",
+    "filters": "Filter pages",
+    "filter": {
+      "all": "All",
+      "queue": "Waiting for review",
+      "published": "Published"
+    },
+    "empty": "Nothing here yet.",
+    "type": "Type",
+    "medical": "Medical",
+    "general": "General",
+    "statusLabel": "Status",
+    "status": {
+      "draft": "Draft",
+      "published": "Published"
+    },
+    "review": {
+      "not_required": "No review needed",
+      "pending": "Draft: awaiting Doctor review",
+      "accurate": "Doctor: accurate",
+      "needs_changes": "Doctor: needs changes"
+    },
+    "updated": "Updated",
+    "updatedAt": "Last updated {{date}}",
+    "editor": "Edit page",
+    "fields": {
+      "slug": "Address name",
+      "slugHint": "Lowercase letters, numbers and hyphens, for example what-are-nanobots",
+      "medical": "This is medical content (needs Doctor review)",
+      "title": "Title",
+      "body": "Text (a blank line starts a new paragraph)",
+      "references": "References",
+      "referencesHint": "One reference per line. Add only sources that were checked."
+    },
+    "slugError": "Use lowercase letters, numbers and hyphens only.",
+    "medicalNote": "Any edit sends this page back to Doctor review.",
+    "generalNote": "General pages do not need a Doctor review.",
+    "saved": "Saved",
+    "reviewTitle": "Your review",
+    "reviewComment": "Review comment",
+    "reviewHint": "A comment is required when you choose Needs changes.",
+    "ownEdit": "You made the latest edit, so another Doctor must review it.",
+    "accurate": "Mark accurate",
+    "needsChanges": "Needs changes",
+    "reviewed": "Review saved",
+    "publish": "Publish",
+    "unpublish": "Unpublish",
+    "published": "Published",
+    "unpublished": "Unpublished",
+    "needsApproval": "A Doctor must mark this page accurate first.",
+    "deleteTitle": "Delete this page?",
+    "deleteText": "\"{{name}}\" will be deleted for good."
+  },
+  "accounts": {
+    "title": "Accounts",
+    "requestsTitle": "Doctor role requests",
+    "requestsLead": "Check the person's credentials outside this site, then approve or decline.",
+    "requestsEmpty": "No pending requests.",
+    "approve": "Approve",
+    "decline": "Decline",
+    "approved": "Doctor role granted",
+    "declined": "Request declined",
+    "search": "Search by name or email",
+    "searchButton": "Search",
+    "role": "Role",
+    "status": "Status",
+    "actions": "Actions",
+    "state": {
+      "active": "Active",
+      "disabled": "Disabled"
+    },
+    "roleChanged": "Role changed",
+    "disable": "Disable",
+    "enable": "Enable",
+    "statusChanged": "Account updated",
+    "reset": "Reset access",
+    "resetTitle": "One-time reset code",
+    "resetText": "{{email}} was signed out everywhere. Give this code to the person. It works once and expires in 24 hours.",
+    "resetToken": "Reset code",
+    "resetHint": "You cannot see anyone's password. The person sets a new one with this code.",
+    "deleteTitle": "Delete this account?",
+    "deleteText": "{{email}} and everything saved by this account will be deleted for good.",
+    "deleted": "Account deleted"
+  },
+  "logs": {
+    "title": "Logs",
+    "audit": "Audit log",
+    "security": "Security log",
+    "filter": "Filter",
+    "filterAudit": "Action starts with, for example content",
+    "filterSecurity": "Exact event, for example login_failed",
+    "apply": "Apply filter",
+    "when": "When",
+    "actor": "Who",
+    "action": "Action",
+    "target": "Target",
+    "detail": "Detail",
+    "result": "Result",
+    "event": "Event",
+    "email": "Email tried",
+    "ip": "Address",
+    "path": "Path",
+    "empty": "No entries."
+  },
+  "settings": {
+    "title": "Settings",
+    "siteName": "Site name",
+    "defaultLanguage": "Default language",
+    "saved": "Settings saved",
+    "modelTitle": "Detection model",
+    "modelText": "The model socket is ready. It stays disconnected until the team delivers a model."
+  },
+  "errors": {
+    "generic": "Something went wrong. Try again.",
+    "network": "Cannot reach the server. Check your connection.",
+    "forbidden": "You do not have access to this page",
+    "forbiddenHint": "This area is for another role.",
+    "not_found": "Page not found",
+    "notFoundHint": "The page you asked for does not exist or is not available to you.",
+    "not_authenticated": "Please log in first.",
+    "invalid_credentials": "Email or password is incorrect.",
+    "email_unavailable": "This email cannot be used. Try another one.",
+    "too_many_attempts": "Too many attempts. Wait a few minutes and try again.",
+    "csrf_invalid": "Security check failed. Reload the page.",
+    "origin_invalid": "Security check failed. Reload the page.",
+    "validation_error": "Some details are not valid.",
+    "wrong_password": "The password is not correct.",
+    "request_pending": "You already have a pending request.",
+    "last_admin": "The last remaining Admin cannot be removed or disabled.",
+    "slug_taken": "This address name is already used.",
+    "doctor_approval_required": "A Doctor must approve this content first.",
+    "self_review": "You cannot review your own edits.",
+    "comment_required": "Write a comment when changes are needed.",
+    "both_languages_required": "Fill in both English and Arabic before publishing.",
+    "not_medical": "Only medical content is reviewed.",
+    "invalid_reset_token": "This reset code is not valid or has expired.",
+    "run_limit": "You reached the limit of saved results.",
+    "already_decided": "This request was already decided.",
+    "use_profile": "Delete your own account from your profile.",
+    "chat_disabled": "The assistant is turned off."
+  },
+  "imaging": {
+    "eyebrow": "Lung CT scan",
+    "title": "Look at a lung CT scan",
+    "lead": "Look at a lung CT scan: the tool tells the type of cancer, its grade and stage, and marks where the tumor is.",
+    "stageLabel": "Lung CT scan view",
+    "imageLabel": "Lung CT scan with marked areas",
+    "analyze": "Analyze the scan",
+    "again": "Analyze again",
+    "analyzeHint": "Start the analysis of the scan",
+    "noUpload": "Only the example image is available. Uploading patient scans is not allowed.",
+    "progress": "Analysis progress",
+    "caption": {
+      "ready": "Press Analyze. The lung scan is ready.",
+      "looking": "Looking at both lungs.",
+      "marking": "Marking the suspected area.",
+      "done": "Done. The suspected area is marked in red."
+    },
+    "headline": "Finding: {{type}} in the left lung.",
+    "subline": "Suspected tumor areas marked: {{count}}.",
+    "types": {
+      "adenocarcinoma": "Lung adenocarcinoma"
+    },
+    "type": "Cancer type",
+    "typeHint": "Taken from the title of the example image.",
+    "grade": "Grade",
+    "gradeHint": "The source does not state a grade. A real model or a pathology report would give it here.",
+    "stage": "Stage",
+    "stageHint": "The source does not state a stage. A real model or a Doctor would give it here.",
+    "notStated": "Not stated",
+    "factsLabel": "Main findings",
+    "tumorTag": "Suspected tumor",
+    "patientRight": "Patient right",
+    "patientLeft": "Patient left",
+    "sideHint": "In CT images the left side of the picture is the patient's right side.",
+    "legend": {
+      "tumor": {
+        "name": "Suspected tumor area",
+        "hint": "Red box with corner marks and a light red fill."
+      },
+      "lung_field": {
+        "name": "Lung area",
+        "hint": "Green dashed outline. Drawn only for reference."
+      }
+    },
+    "credit": "Image: \"{{title}}\" by {{author}}, {{license}}.",
+    "creditLink": "Source and license",
+    "runName": "Lung CT scan",
+    "saving": "Saving",
+    "saved": "Saved to My Results",
+    "savedToast": "Result saved to My Results",
+    "gradeValue": "Grade {{value}}",
+    "stageValue": "Stage {{value}}",
+    "severity": {
+      "grade": {
+        "title": "Grade colors",
+        "1": {
+          "name": "Grade 1: low",
+          "hint": "Cells look close to normal and grow slowly."
+        },
+        "2": {
+          "name": "Grade 2: moderate",
+          "hint": "Cells look somewhat different and grow at a moderate pace."
+        },
+        "3": {
+          "name": "Grade 3: high",
+          "hint": "Cells look very different and grow fast."
+        },
+        "4": {
+          "name": "Grade 4: very high",
+          "hint": "Cells look abnormal and grow very fast."
+        }
+      },
+      "stage": {
+        "title": "Stage colors",
+        "1": {
+          "name": "Stage I",
+          "hint": "Small tumor, still in one place."
+        },
+        "2": {
+          "name": "Stage II",
+          "hint": "Larger tumor, or nearby lymph nodes are involved."
+        },
+        "3": {
+          "name": "Stage III",
+          "hint": "Spread to nearby structures or lymph nodes in the chest."
+        },
+        "4": {
+          "name": "Stage IV",
+          "hint": "Spread to the other lung or to other organs."
+        }
+      }
+    }
+  },
+  "staff": {
+    "eyebrow": "Results",
+    "title": "Users' results",
+    "lead": "Every user's saved results, shown with the account name of the user.",
+    "search": "Search by user or result name",
+    "empty": "No results yet.",
+    "user": "User account",
+    "date": "Date"
+  },
+  "chat": {
+    "name": "Nano",
+    "title": "{{name}}, your site assistant",
+    "subtitle": "Your guide to the whole platform",
+    "open": "Ask {{name}}",
+    "close": "Close the assistant",
+    "dismiss": "Dismiss",
+    "newChat": "New chat",
+    "placeholder": "Ask anything about the site",
+    "send": "Send",
+    "typing": "{{name}} is typing",
+    "welcome": "Beep! I'm {{name}}, a tiny nanobot who lives inside this scanner. I know every page and button on this site, so give me a mission, in English or Arabic.",
+    "status": {
+      "idle": "Online and curious",
+      "thinking": "Scanning for the answer...",
+      "typing": "Writing back",
+      "listening": "Listening...",
+      "sad": "Feeling sad...",
+      "glad": "So happy!"
+    },
+    "sound": {
+      "on": "Sounds on. Click to mute",
+      "off": "Sounds off. Click to turn on"
+    },
+    "mic": {
+      "start": "Speak your question",
+      "stop": "Stop listening",
+      "denied": "The microphone is blocked. Allow it in your browser settings to talk to me."
+    },
+    "nudge": "Need a hand with this page? Ask {{name}}",
+    "error": "I could not answer right now. Please try again in a moment.",
+    "ctx": {
+      "home": {
+        "1": "What can I do on this site?",
+        "2": "How do I start?",
+        "3": "How do I install the app?"
+      },
+      "simulation": {
+        "1": "How do I analyze the scan?",
+        "2": "What do the colors mean?",
+        "3": "What are grade and stage?"
+      },
+      "results": {
+        "1": "How do I rename or delete a result?",
+        "2": "How do I share a result?",
+        "3": "Where are my results saved?"
+      },
+      "result": {
+        "1": "What does this result mean?",
+        "2": "How do I share this result?",
+        "3": "How do I download the image?"
+      },
+      "profile": {
+        "1": "How do I become a Doctor?",
+        "2": "How do I change my password?",
+        "3": "How do I delete my account?"
+      },
+      "staff": {
+        "1": "How do I open a user's result?",
+        "2": "How do I write a comment?",
+        "3": "What can a Doctor see here?"
+      },
+      "content": {
+        "1": "How does the review workflow work?",
+        "2": "Why can't I publish this page?",
+        "3": "What is a medical page?"
+      },
+      "accounts": {
+        "1": "How do I approve a Doctor request?",
+        "2": "How do I reset someone's access?",
+        "3": "Why can't I remove the last Admin?"
+      },
+      "logs": {
+        "1": "What is the audit log?",
+        "2": "What is the security log?",
+        "3": "How do I filter the logs?"
+      },
+      "settings": {
+        "1": "What can I change here?",
+        "2": "What is the model status?",
+        "3": "Who can open this page?"
+      },
+      "login": {
+        "1": "I forgot my password",
+        "2": "Why is my login blocked?",
+        "3": "Do I need an account?"
+      },
+      "register": {
+        "1": "What password do I need?",
+        "2": "Can I choose the Doctor role?",
+        "3": "What happens after I sign up?"
+      },
+      "other": {
+        "1": "What can I do on this site?",
+        "2": "How do I analyze the scan?",
+        "3": "How do I install the app?"
+      }
+    },
+    "park": {
+      "park": "Keep Nano in the corner (it stops walking)",
+      "release": "Let Nano walk around again"
+    },
+    "scan": {
+      "found": "Oh no... I can see a tumor marked in this scan. That makes me really sad. Only a doctor can tell what it means.",
+      "clear": "Yay! I cannot see any tumor marked in this scan. That makes me so happy! Only a doctor can confirm it."
+    }
+  },
+  "install": {
+    "title": "Install the app",
+    "lead": "Install the site on your device to open it like an app, in its own window, with the site icon.",
+    "ios": {
+      "title": "On iPhone or iPad (Safari)",
+      "1": "Open the site in Safari.",
+      "2": "Press the Share button at the bottom of the screen.",
+      "3": "Choose Add to Home Screen, then Add."
+    },
+    "android": {
+      "title": "On Android (Chrome or Edge)",
+      "1": "Press the browser menu (three dots) at the top.",
+      "2": "Choose Install app, or Add to Home screen.",
+      "3": "Confirm. The app icon appears on your home screen."
+    },
+    "desktop": {
+      "title": "On a computer (Chrome or Edge)",
+      "1": "Look for the install icon at the right end of the address bar.",
+      "2": "Or open the browser menu and choose Install Nanobots and Cancer Cells.",
+      "3": "Confirm. The app opens in its own window."
+    },
+    "done": "Got it"
+  }
+}

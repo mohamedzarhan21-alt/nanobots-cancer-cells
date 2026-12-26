@@ -1,0 +1,168 @@
+/* ---------- lung CT scan ---------- */
+.mode-tabs {
+  margin-bottom: var(--s-4);
+}
+
+.scan {
+  position: relative;
+  direction: ltr;
+  width: 100%;
+  max-width: 760px;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: var(--r-md);
+  background: #000;
+  line-height: 0;
+}
+
+.scan__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+}
+
+.scan__overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.scan__tumor,
+.scan__field {
+  animation: pop 0.6s var(--ease) both;
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.scan__tag {
+  position: absolute;
+  padding: 2px 8px;
+  border-radius: var(--r-sm);
+  background: var(--c-cancer);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.scan__line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--c-bot);
+  box-shadow: 0 0 18px 6px var(--c-bot);
+}
+
+.scan__side {
+  position: absolute;
+  top: 6px;
+  font-size: 11px;
+  line-height: 1.3;
+  color: rgba(255, 255, 255, 0.8);
+  background: rgba(0, 0, 0, 0.5);
+  padding: 1px 6px;
+  border-radius: 6px;
+}
+
+.scan__side--left {
+  left: 6px;
+}
+
+.scan__side--right {
+  right: 6px;
+}
+
+.scanpanel {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.stats--three {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.stat__value--text {
+  font-size: clamp(1.4rem, 1.1rem + 1.2vw, 2.2rem);
+}
+
+.credit {
+  font-size: var(--fs-xs);
+}
+
+@media (max-width: 760px) {
+  .stats--three {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- grade and stage colors ---------- */
+.meter {
+  display: flex;
+  gap: 4px;
+  margin-top: var(--s-2);
+}
+
+.meter__seg {
+  flex: 1;
+  height: 12px;
+  border-radius: 3px;
+  background: var(--line);
+}
+
+.meter__seg[data-on="true"] {
+  clip-path: polygon(0 0, 100% 0, 88% 100%, 0 100%);
+}
+
+:root[dir="rtl"] .meter__seg[data-on="true"] {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 12% 100%);
+}
+
+.meter--small {
+  width: 64px;
+  flex: none;
+  margin-top: 0;
+}
+
+.meter--small .meter__seg {
+  height: 10px;
+}
+
+.severity-legends {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-5);
+}
+
+.legend__item[data-active="true"] {
+  background: var(--accent-soft);
+  border-radius: var(--r-sm);
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.chip {
+  display: inline-block;
+  padding: 2px var(--s-3);
+  border: 2px solid var(--line);
+  border-radius: var(--r-pill);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .severity-legends {
+    grid-template-columns: 1fr;
+  }
+}

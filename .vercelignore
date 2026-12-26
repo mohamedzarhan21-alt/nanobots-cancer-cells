@@ -1,0 +1,11 @@
+backend/.venv
+backend/data
+backend/.env
+backend/tests
+backend/alembic
+frontend/node_modules
+frontend/dist
+frontend/e2e
+frontend/test-results
+docs/screenshots
+**/__pycache__

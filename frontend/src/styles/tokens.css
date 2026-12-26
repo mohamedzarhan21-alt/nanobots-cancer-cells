@@ -1,0 +1,150 @@
+/* Design tokens: deep clinical glass. Dark is the default; light mirrors every token. */
+:root {
+  /* spacing scale (4px base) */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4.5rem;
+  --s-9: 7rem;
+
+  /* radius scale */
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 26px;
+  --r-pill: 999px;
+
+  /* type */
+  --font-display: "Bricolage Grotesque Variable", "Readex Pro Variable", sans-serif;
+  --font-body: "IBM Plex Sans", "IBM Plex Sans Arabic", sans-serif;
+  --fs-xs: 0.78rem;
+  --fs-sm: 0.9rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.2rem;
+  --fs-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2.1rem);
+  --fs-2xl: clamp(2rem, 1.4rem + 2.4vw, 3.3rem);
+  --fs-hero: clamp(2.6rem, 1.4rem + 5vw, 5.6rem);
+
+  /* motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --t-fast: 160ms;
+  --t-base: 320ms;
+
+  --nav-h: 72px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --max-w: 1280px;
+}
+
+:root[lang="ar"] {
+  --font-display: "Readex Pro Variable", "Bricolage Grotesque Variable", sans-serif;
+  --font-body: "IBM Plex Sans Arabic", "IBM Plex Sans", sans-serif;
+}
+
+/* ---------- dark (default) ---------- */
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-0: #021018;
+  --bg-1: #05202d;
+  --bg-2: #0a3342;
+  --text: #e9f6f9;
+  --text-muted: #9bbcc7;
+  --text-faint: #6f93a0;
+  --accent: #2ee6f2;
+  --accent-ink: #021018;
+  --accent-soft: rgba(46, 230, 242, 0.14);
+  --warm: #ff7a59;
+  --warm-soft: rgba(255, 122, 89, 0.16);
+  --danger: #ff6b6b;
+  --success: #3ddc97;
+  --focus: #ffd166;
+
+  --glass-bg: rgba(12, 46, 62, 0.46);
+  --glass-bg-strong: rgba(9, 36, 50, 0.78);
+  --glass-border: rgba(150, 232, 244, 0.2);
+  --glass-hi: rgba(255, 255, 255, 0.1);
+  --glass-solid: #0b2d3d;
+  --line: rgba(150, 232, 244, 0.14);
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-2: 0 14px 40px -12px rgba(0, 0, 0, 0.55);
+  --shadow-3: 0 30px 80px -20px rgba(0, 0, 0, 0.7);
+  --glow: 0 0 40px rgba(46, 230, 242, 0.25);
+
+  --orb-a: rgba(46, 230, 242, 0.22);
+  --orb-b: rgba(255, 122, 89, 0.2);
+  --noise-opacity: 0.07;
+
+  /* cell state colors: Okabe-Ito derived, tuned for the dark map */
+  --c-healthy: #25c79a;
+  --c-suspected: #f2c230;
+  --c-cancer: #f0505a;
+  --c-targeted: #e04fc0;
+  --c-treated: #4a95f0;
+  --c-affected: #f39a2e;
+  --c-bot: #2ee6f2;
+  --c-ink: #031019;
+  --map-bg: #04151f;
+  --map-grid: rgba(150, 232, 244, 0.06);
+
+  /* grade and stage levels: 1 mildest to 4 most severe */
+  --lv1: #25c79a;
+  --lv2: #f2c230;
+  --lv3: #f39a2e;
+  --lv4: #f0505a;
+}
+
+/* ---------- light ---------- */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg-0: #e6f1f4;
+  --bg-1: #d4e8ee;
+  --bg-2: #bfdde6;
+  --text: #0a2430;
+  --text-muted: #3d5f6c;
+  --text-faint: #5f808c;
+  --accent: #00798a;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(0, 121, 138, 0.12);
+  --warm: #c8402a;
+  --warm-soft: rgba(200, 64, 42, 0.12);
+  --danger: #b3261e;
+  --success: #12795a;
+  --focus: #9a5b00;
+
+  --glass-bg: rgba(255, 255, 255, 0.58);
+  --glass-bg-strong: rgba(255, 255, 255, 0.86);
+  --glass-border: rgba(255, 255, 255, 0.85);
+  --glass-hi: rgba(255, 255, 255, 0.9);
+  --glass-solid: #f4fafb;
+  --line: rgba(10, 36, 48, 0.12);
+  --shadow-1: 0 1px 2px rgba(10, 36, 48, 0.12);
+  --shadow-2: 0 14px 36px -14px rgba(10, 60, 80, 0.35);
+  --shadow-3: 0 30px 70px -24px rgba(10, 60, 80, 0.45);
+  --glow: 0 0 40px rgba(0, 121, 138, 0.18);
+
+  --orb-a: rgba(0, 150, 170, 0.22);
+  --orb-b: rgba(240, 110, 80, 0.2);
+  --noise-opacity: 0.05;
+
+  --c-healthy: #00856a;
+  --c-suspected: #b88700;
+  --c-cancer: #c62b35;
+  --c-targeted: #b3237f;
+  --c-treated: #1b63bd;
+  --c-affected: #d9690b;
+  --c-bot: #0097a7;
+  --c-ink: #06202e;
+  --map-bg: #f2f9fb;
+  --map-grid: rgba(10, 36, 48, 0.07);
+
+  --lv1: #00856a;
+  --lv2: #a87b00;
+  --lv3: #c25e00;
+  --lv4: #c62b35;
+}
